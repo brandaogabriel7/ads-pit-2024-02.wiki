@@ -29,7 +29,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 4 dias
 
-**Milestone associada:**
+**Milestone associada:** [Navegar pelos produtos da loja Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/3)
 
 ## 3. Visualizar detalhes de um produto
 
@@ -43,7 +43,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 1 dia
 
-**Milestone associada:**
+**Milestone associada:** [Visualizar detalhes de um produto Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/4)
 
 ## 4. Adicionar produtos ao carrinho de compras
 
@@ -57,7 +57,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 1 dia
 
-**Milestone associada:**
+**Milestone associada:** [Adicionar produtos ao carrinho de compras Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/5)
 
 ## 5. Customizar opções dos produtos
 
@@ -70,7 +70,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Customizar opções dos produtos Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/6)
 
 ## 6. Fazer alterações no carrinho de compras
 
@@ -85,7 +85,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 1 dia
 
-**Milestone associada:**
+**Milestone associada:** [Fazer alterações no carrinho de compras Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/7)
 
 ## 7. Registrar uma nova conta
 
@@ -105,7 +105,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Registrar uma nova conta Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/8)
 
 ## 8. Fazer login na loja
 
@@ -119,7 +119,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Fazer login na loja Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/9)
 
 ## 9. Finalizar compras
 
@@ -134,7 +134,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 5 dias
 
-**Milestone associada:**
+**Milestone associada:** [Finalizar compras Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/10)
 
 ## 10. Listar todos os pedidos da conta
 
@@ -148,7 +148,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Listar todos os pedidos da conta Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/11)
 
 ## 11. Acompanhar status de pedidos em progresso
 
@@ -161,7 +161,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Acompanhar status de pedidos em progresso Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/12)
 
 ## 12. Receber atualizações por email
 
@@ -173,7 +173,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Receber atualizações por email Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/13)
 
 ## 13. Pedir suporte à loja
 
@@ -187,7 +187,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 4 dias
 
-**Milestone associada:**
+**Milestone associada:** [Pedir suporte à loja Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/14)
 
 ## 14. Fornecer feedback sobre produtos
 
@@ -201,7 +201,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Fornecer feedback sobre produtos Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/15)
 
 ## 15. Cadastrar produtos no estoque
 
@@ -214,7 +214,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Cadastrar produtos no estoque Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/16)
 
 ## 16. Visualizar produtos em estoque
 
@@ -228,7 +228,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Visualizar produtos em estoque Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/17)
 
 ## 17. Fazer perguntas sobre os produtos
 
@@ -241,7 +241,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Fazer perguntas sobre os produtos Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/18)
 
 ## 18. Responder perguntas sobre os produtos
 
@@ -254,7 +254,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 1 dia
 
-**Milestone associada:**
+**Milestone associada:** [Responder perguntas sobre os produtos Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/19)
 
 ## 19. Tirar produtos de estoque
 
@@ -268,7 +268,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 2 dias
 
-**Milestone associada:**
+**Milestone associada:** [Tirar produtos de estoque Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/20)
 
 ## 20. Adicionar produtos de volta ao estoque
 
@@ -281,7 +281,7 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 1 dia
 
-**Milestone associada:**
+**Milestone associada:** [Adicionar produtos de volta ao estoque Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/21)
 
 ## 21. Gerenciar conta de usuário
 
@@ -294,4 +294,4 @@ Essa é uma lista das histórias de usuário da aplicação de e-commerce. Todas
 
 **Tempo estimado:** 3 dias
 
-**Milestone associada:**
+**Milestone associada:** [Gerenciar conta de usuário Milestone](https://github.com/brandaogabriel7/ads-pit-2024-02/milestone/22)
